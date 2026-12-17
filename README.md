@@ -19,6 +19,18 @@ You can change the share directory in the settings using your Wiimote.
     - SMB Guest authentication may be required to be enabled in Windows, if authentication is not set up.
 5. Optionally, install the channel from the Settings menu for easier access to SMBii.
 
+## Themes
+
+SMBii does not run without at least one theme installed. The default theme is included in all copies of the program in
+binary form. Themes should be placed on the SD card or USB drive in the apps/smbii/themes subdirectory.
+
+Themes can be downloaded from and contributed to over on the [smbii-themes](https://github.com/ForwarderFactory/smbii-themes)
+repository.
+
+When making themes, it is safe to leave out any components which you do not override. In cases where no file is available,
+the default theme will be used in its place. Please see the theme.ini file in theme/ for a good example on how a theme is
+made. There you can see each key and possible values.
+
 ## Dolphin Emulator note
 
 Windows does not allow you to bind to a port on the default port, 445, which is also the port Windows 
