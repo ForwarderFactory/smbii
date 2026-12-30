@@ -8,7 +8,7 @@ include(FetchContent)
 
 find_package(netkit QUIET)
 if (NOT netkit_FOUND)
-    FetchContent_Declare(netkit GIT_REPOSITORY https://github.com/jacnils/netkit.git
+    FetchContent_Declare(netkit GIT_REPOSITORY https://github.com/netkitcpp/netkit.git
         GIT_TAG origin/master
     )
     FetchContent_MakeAvailable(netkit)
