@@ -9,7 +9,7 @@ include(FetchContent)
 find_package(netkit QUIET)
 if (NOT netkit_FOUND)
     FetchContent_Declare(netkit GIT_REPOSITORY https://github.com/netkitcpp/netkit.git
-        GIT_TAG origin/master
+        GIT_TAG v0.7.0
     )
     FetchContent_MakeAvailable(netkit)
 endif()
